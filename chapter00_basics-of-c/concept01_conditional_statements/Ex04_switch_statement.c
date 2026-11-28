@@ -3,8 +3,9 @@
 
 int main() {
     int choice;
-    printf("Choose a number between 1 to 7 to get day\n: ");
+    printf("Choose a number between 1 to 7 to get day : ");
     scanf("%d", &choice);
+    printf("\n");
 
     switch(choice) {
         case 1: {
