@@ -2,6 +2,8 @@
 #include <stdlib.h>
 
 int main() {
+    printf("-------WHILE LOOP IMPLEMENTATION------ \n");
+    printf(" This program is to test while loops. \n");
 
     char name[25];
     printf("Enter your name: ");
